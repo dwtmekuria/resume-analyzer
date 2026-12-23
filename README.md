@@ -46,3 +46,9 @@ npm run start:dev
 - [ ] Day 5: History + pagination
 - [ ] Day 6: PDF upload
 - [ ] Day 7: Deploy + observability
+
+## Known Issues
+
+- `npm audit` reports 14 vulnerabilities in **dev-only tooling** (Jest, NestJS CLI).
+  These do not affect the production runtime. Tracked for resolution when upstream
+  packages release fixed versions.
